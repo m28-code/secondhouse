@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>見学・お問い合わせ | セカンドハウス</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sh-common.css">
+  <style>
+    .contact-intro { font-size:13px; color:var(--muted); line-height:2.2; margin-bottom:8px; }
+    .note-text { font-size:12px; color:var(--muted); background:var(--cream-card); border-radius:12px; padding:12px 16px; margin-bottom:28px; line-height:1.8; }
+    .contact-form { display:flex; flex-direction:column; gap:20px; }
+    .form-group { display:flex; flex-direction:column; gap:6px; }
+    .form-label { font-size:13px; font-weight:500; display:flex; align-items:center; gap:8px; }
+    .required { background:var(--gold); color:#fff; font-size:10px; font-weight:700; padding:2px 7px; border-radius:4px; letter-spacing:.5px; }
+    .form-input, .form-select, .form-textarea {
+      width:100%; padding:13px 16px;
+      border:1.5px solid rgba(61,58,53,.15);
+      border-radius:12px;
+      font-family:inherit; font-size:13px;
+      background:var(--cream-card);
+      color:var(--text);
+      transition:border-color .2s;
+      -webkit-appearance:none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      outline:none; border-color:var(--gold);
+    }
+    .form-textarea { resize:vertical; min-height:140px; }
+    .form-privacy { }
+    .form-check-label { display:flex; align-items:flex-start; gap:10px; font-size:13px; cursor:pointer; }
+    .form-check-label input[type="checkbox"] { width:18px; height:18px; flex-shrink:0; margin-top:1px; accent-color:var(--gold); }
+    .form-check-label a { color:var(--gold); text-decoration:underline; }
+    .form-submit { text-align:center; padding-top:8px; }
+    .btn-submit {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      background:var(--gold); color:#fff;
+      padding:16px 48px; border-radius:60px;
+      font-size:14px; font-weight:700; font-family:inherit;
+      border:none; cursor:pointer;
+      transition:opacity .2s;
+      width:100%;
+    }
+    .btn-submit:hover { opacity:.85; }
+    @media (min-width:768px) { .btn-submit { width:auto; } }
+    .contact-methods { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:32px; }
+    .contact-method { background:var(--cream-card); border-radius:20px; padding:24px 18px; text-align:center; }
+    .contact-method .icon { font-size:28px; margin-bottom:10px; }
+    .contact-method h3 { font-size:14px; font-weight:700; margin-bottom:6px; }
+    .contact-method p { font-size:12px; color:var(--muted); line-height:1.7; }
+    .contact-method a { color:var(--gold); font-weight:700; font-size:16px; }
+    @media (min-width:768px) { .contact-methods { grid-template-columns:repeat(3,1fr); } }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+<header>
+  <a href="second-house.html" class="logo-link"><img src="logo.jpg" alt="犬の幼稚園 セカンドハウス" class="logo-img"></a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+    <div class="menu-bars"><div class="menu-bar"></div><div class="menu-bar"></div><div class="menu-bar"></div></div>
+    <span class="menu-label">menu</span>
+  </button>
+</header>
+<nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <button class="nav-close" id="navClose" aria-label="メニューを閉じる">✕</button>
+  <a href="second-house.html">ホーム</a>
+  <a href="kindergarten.html">犬の幼稚園</a>
+  <a href="hotel.html">ペットホテル</a>
+  <a href="oneday.html">単発お預かり</a>
+  <a href="price.html">料金案内</a>
+  <a href="inquiry.html">見学・お問い合わせ</a>
+</nav>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<div class="page-hero">
+  <div class="blob"></div><div class="blob blob2"></div>
+  <span class="sec-en">Contact</span>
+  <h1>見学・お問い合わせ</h1>
+  <p>ご質問・ご相談・見学のお申し込みなど、<br>お気軽にご連絡ください。</p>
+</div>
+
+<section class="content-sec">
+  <span class="sec-en">Contact Us</span>
+  <h2>お問い合わせ方法</h2>
+
+  <div class="contact-methods">
+    <div class="contact-method">
+      <div class="icon">📞</div>
+      <h3>お電話</h3>
+      <a href="tel:078-123-4567">078-123-4567</a>
+      <p>営業時間内にお気軽に<br>お電話ください</p>
+    </div>
+    <div class="contact-method">
+      <div class="icon">💬</div>
+      <h3>LINE</h3>
+      <p>LINEからのお問い合わせも<br>受け付けております</p>
+    </div>
+    <div class="contact-method">
+      <div class="icon">✉️</div>
+      <h3>メールフォーム</h3>
+      <p>下記フォームよりご送信ください。<br>2〜3営業日以内にご返信します</p>
+    </div>
+  </div>
+
+  <p class="note-text">※ お急ぎの場合はお電話（078-123-4567）にてお問い合わせいただくと、スムーズにご対応できます。<br>※ 営業時間：9:00〜18:00　定休日：日曜・不定休</p>
+
+  <form class="contact-form" action="#" method="post">
+    <div class="form-group">
+      <label for="name" class="form-label">お名前 <span class="required">必須</span></label>
+      <input type="text" id="name" name="name" class="form-input" placeholder="例）山田 太郎" required>
+    </div>
+    <div class="form-group">
+      <label for="email" class="form-label">メールアドレス <span class="required">必須</span></label>
+      <input type="email" id="email" name="email" class="form-input" placeholder="例）example@email.com" required>
+    </div>
+    <div class="form-group">
+      <label for="tel" class="form-label">電話番号</label>
+      <input type="tel" id="tel" name="tel" class="form-input" placeholder="例）078-000-0000">
+    </div>
+    <div class="form-group">
+      <label for="subject" class="form-label">お問い合わせ種別 <span class="required">必須</span></label>
+      <select id="subject" name="subject" class="form-select" required>
+        <option value="">選択してください</option>
+        <option value="visit">見学・体験入園について</option>
+        <option value="kindergarten">犬の幼稚園（月額コース）について</option>
+        <option value="hotel">ペットホテルについて</option>
+        <option value="oneday">単発お預かりについて</option>
+        <option value="price">料金・プランについて</option>
+        <option value="other">その他</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="dog-info" class="form-label">ワンちゃんの情報（任意）</label>
+      <input type="text" id="dog-info" name="dog-info" class="form-input" placeholder="例）トイプードル・2歳・オス・4kg">
+    </div>
+    <div class="form-group">
+      <label for="message" class="form-label">お問い合わせ内容 <span class="required">必須</span></label>
+      <textarea id="message" name="message" class="form-textarea" rows="6" placeholder="ご質問・ご相談内容をご記入ください。" required></textarea>
+    </div>
+    <div class="form-group form-privacy">
+      <label class="form-check-label">
+        <input type="checkbox" name="privacy" required>
+        <span><a href="#" target="_blank">プライバシーポリシー</a>に同意する</span>
+      </label>
+    </div>
+    <div class="form-submit">
+      <button type="submit" class="btn-submit">送信する →</button>
+    </div>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-logo"><img src="logo.jpg" alt="犬の幼稚園 セカンドハウス" class="footer-logo-img"></div>
+  <div class="footer-cta">
+    <a href="tel:078-123-4567" class="btn-cta reserve">📞 ご予約・お問い合わせ</a>
+    <a href="inquiry.html" class="btn-cta trial">🌿 体験入園を申し込む</a>
+    <a href="#" class="btn-cta contact">💬 LINE でお問い合わせ</a>
+  </div>
+  <nav class="footer-nav">
+    <a href="second-house.html" class="fnav-item">ホーム <span>→</span></a>
+    <div>
+      <a href="kindergarten.html" class="fnav-sub">－ 犬の幼稚園 <span>→</span></a>
+      <a href="hotel.html" class="fnav-sub">－ ペットホテル <span>→</span></a>
+      <a href="oneday.html" class="fnav-sub">－ 単発お預かり <span>→</span></a>
+    </div>
+    <a href="price.html" class="fnav-item">料金案内 <span>→</span></a>
+    <a href="inquiry.html" class="fnav-item">見学・お問い合わせ <span>→</span></a>
+  </nav>
+  <div class="footer-bottom">
+    <span>© 2025 犬の幼稚園 セカンドハウス</span>
+    <a href="#">プライバシーポリシー</a>
+  </div>
+</footer>
+<button id="scroll-top" aria-label="トップへ戻る">↑</button>
+<div class="sp-bar">
+  <a href="tel:078-123-4567" class="sp-bar-btn sp-tel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    TEL
+  </a>
+  <a href="#" class="sp-bar-btn sp-line">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596a1 1 0 0 1-.199.031c-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595a1 1 0 0 1 .194-.033c.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    LINE
+  </a>
+  <a href="https://maps.google.com/maps?q=神戸市" target="_blank" rel="noopener" class="sp-bar-btn sp-map">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    MAP
+  </a>
+</div>
+<script>
+(function(){
+  var menuBtn=document.getElementById("menuBtn"),navClose=document.getElementById("navClose"),
+      navOverlay=document.getElementById("navOverlay"),navBackdrop=document.getElementById("navBackdrop");
+  var sy=0;
+  function openMenu(){sy=window.scrollY;navOverlay.classList.add("open");navOverlay.setAttribute("aria-hidden","false");navBackdrop.classList.add("open");menuBtn.classList.add("is-open");document.body.style.cssText="overflow:hidden;position:fixed;top:-"+sy+"px;width:100%";}
+  function closeMenu(){navOverlay.classList.remove("open");navOverlay.setAttribute("aria-hidden","true");navBackdrop.classList.remove("open");menuBtn.classList.remove("is-open");document.body.style.cssText="";window.scrollTo(0,sy);}
+  menuBtn.addEventListener("click",openMenu);navClose.addEventListener("click",closeMenu);
+  navBackdrop.addEventListener("click",closeMenu);
+  navOverlay.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu);});
+  var st=document.getElementById("scroll-top");
+  window.addEventListener("scroll",function(){st.classList.toggle("visible",window.scrollY>400);});
+  st.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+})();
+</script>
+</div></body></html>
